@@ -104,13 +104,13 @@ Your database is now ready.
 
 ## Configure the System
 
-Now edit `ViMbAdmin/application/config/application.ini` and configure all parameters in the `[user]` section (except `securitysalt` - it's easier to do that later).
+Now edit `vimbadmin/application/config/application.ini` and configure all parameters in the `[user]` section (except `securitysalt` - it's easier to do that later).
 
 ## Filesystem Parmissions
 
-The web server user will need write access to `ViMbAdmin/var/`. On Debian / Ubuntu this is `www-data` but change as appropriate for your system:
+The web server user will need write access to `vimbadmin/var/`. On Debian / Ubuntu this is `www-data` but change as appropriate for your system:
 
-    chown -R www-data: ViMbAdmin/var
+    chown -R www-data: vimbadmin/var
 
 ## Set Up Apache
 
@@ -138,7 +138,7 @@ You may need to edit the above if you're using a different URL or file system pa
 
 ## Welcome to Your New ViMbAdmin Installation!
 
-You should now be greeted with a page welcoming you. If you didn't set the security salt above, then the installer will provide a random string. Place this in `ViMbAdmin/application/config/application.ini` before continuing. If you did set it, then enter it in the Security Salt input box.
+You should now be greeted with a page welcoming you. If you didn't set the security salt above, then the installer will provide a random string. Place this in `vimbadmin/application/config/application.ini` before continuing. If you did set it, then enter it in the Security Salt input box.
 
 This is a security step to ensure that only the person performing the installation can create a super administrator.
 
