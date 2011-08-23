@@ -11,9 +11,70 @@ Log into the server where you wish to install ViMbAdmin.
 Move to the directory where you wish to store the source. Note that it should not be checked out into any web exposed directory (e.g. do not checkout to `/var/www`). In my case, I'm going to use `/usr/local/vimbadmin` so I:
 
     cd /usr/local
-    git clone git://github.com/opensolutions/ViMbAdmin.git
+    git clone git://github.com/opensolutions/ViMbAdmin.git vimbadmin
 
 ## Install Third Party Libraries
+
+ViMbAdmin requires the following third party libraries:
+
+* Zend Framework (V1.11 but other versions may work)
+* Doctrine (V1.2)
+ *Smarty (V3 but later versions of 2 may also work)
+
+You can install / use third party libraries directly into ViMbAdmin's `library/` directory from SVN externals or link to existing copies elsewhere on your system. The following subsections explain each option.
+
+### Install Directly into ViMbAdmin
+
+This is the easiest option by far:
+
+    cd /usr/local/vimbadmin
+    ./bin/library-init.sh
+
+
+To update the libraries at a later date from their respective SVN repositories then just:
+
+    cd /usr/local/vimbadmin
+    ./bin/library-update.sh
+
+### Using Already Installed / Packaged Versions
+
+**Zend Framework**
+
+So long as `Zend/Application.php` is in your path, you should not need to do anything.
+
+This should be the case with a package manager based install of Zend Framework. If not, then you can symlink the Zend directory to the ViMbAdmin library. For example, on Ubuntu 10.10:
+
+    ln -s /usr/share/php/libzend-framework-php/Zend /usr/local/vimbadmin/library/Zend
+
+
+**Doctrine**
+
+So long as `Doctrine.php` is in your path, you should not need to do anything.
+
+If not, then you can symlink the parent directory containing `Doctrine.php` to the ViMbAdmin library. For example:
+
+    ln -s /path/to/doctrine/installation /usr/local/vimbadmin/library/Doctrine
+
+
+**Smarty**
+
+Again, ensure `Smarty.class.php` is in your path.
+
+If not, then you can symlink the parent directory containing this file to the ViMbAdmin library. For example, on Ubuntu 10.10 you could:
+
+    ln -s /usr/share/php/smarty /usr/local/vimbadmin/library/Smarty
+
+If you don't use the symlink method, you will need to update your `vimbadmin/application/config/application.ini` as follows (using the above Ubuntu 10.10 example):
+
+    ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+    ; Smarty View
+    ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+    ...
+    resources.smarty.plugins[] = APPLICATION_PATH "/../library/ViMbAdmin/Smarty/functions"
+    resources.smarty.plugins[] = "/usr/share/php/smarty/plugins"
+    resources.smarty.plugins[] = "/usr/share/php/smarty/sysplugins"
+
+
 
 ## Set Up and Create the Database
 
