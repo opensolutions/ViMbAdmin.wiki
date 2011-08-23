@@ -23,4 +23,4 @@ Now create a symlink:
 
 ### Next Steps
 
-Please continue from the Set Up and Create the Database section of [[Install Using Git]].
+Please continue from the *Install Third Party Libraries* section of [[Install Using Git]].
