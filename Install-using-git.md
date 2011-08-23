@@ -13,6 +13,18 @@ Move to the directory where you wish to store the source. Note that it should no
     cd /usr/local
     git clone git://github.com/opensolutions/ViMbAdmin.git vimbadmin
 
+As it stands, there are two branches of interest:
+
+* **master** - this reflects tagged stable releases as found in the `.tar.gz` downloads. Use this if you want a stable system.
+* **develop** - the branch under active development. Use this if you want the latest but possibly unstable updates.
+
+Regularly *pulling* from either will keep you up to date.
+
+If you plan to use *master* then nothign further is required. To use *develop*, switch your clone to that branch:
+
+    cd /usr/local/vimbadmin
+    git checkout develop
+
 ## Install Third Party Libraries
 
 ViMbAdmin requires the following third party libraries:
