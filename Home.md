@@ -19,7 +19,7 @@ You can browse screenshots at: http://www.opensolutions.ie/open-source/vimbadmin
 * [Change Log](https://github.com/opensolutions/ViMbAdmin/blob/master/CHANGELOG)
 * [Updating](https://github.com/opensolutions/ViMbAdmin/blob/master/UPDATING)
 * Installation from packages: [[Installation Instructions]]
-* Installation from Subversion: [[Install Using Subversion]]
+* Installation from Git: [[Install Using Git]]
 * Migrate from Postfix Admin: [[Migrate From PostfixAdmin]]
 
 ## Requirements
