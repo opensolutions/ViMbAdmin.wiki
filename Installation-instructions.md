@@ -7,55 +7,67 @@ We'd love for people to try these and provide feedback for different operating s
 
 Please visit:
 
-http://code.google.com/p/vimbadmin/downloads/list
+https://github.com/opensolutions/ViMbAdmin/archives/develop
 
 and download the latest version.
 
 ## Unpack to Your Target Directory
 
-I'm going to use /usr/local/vimbadmin so I can proceed as follows assuming that I have downloaded the tar.bz version to my current working directory:
+I'm going to use `/usr/local/vimbadmin` so I can proceed as follows assuming that I have downloaded the tar.gz version to my current working directory:
 
-tar jxvf vimbadmin-0.1.tar.bz --directory /usr/local/
-If using the tar.gz version, change the command line to:
+    tar jxvf vimbadmin-0.2.6.tar.gz --directory /usr/local/
 
-tar zxvf vimbadmin-0.1.tar.bz --directory /usr/local/
 Now create a symlink:
 
-ln -s /usr/local/vimbadmin-0.1 /usr/local/vimbadmin
-Thirdparty Libraries
-ViMbAdmin requires the following third party libraries which are included with the svn checkout as external sources:
+    ln -s /usr/local/vimbadmin-0.2.6 /usr/local/vimbadmin
 
-Zend Framework (V1.11 but other versions may work)
-Doctrine (V1.2)
-Smarty (V3 but later versions of 2 may also work)
-These are checked out into the vimbadmin/library directory with the svn chackout. The following should help set them up for the packaged version:
+## Thirdparty Libraries
 
-Zend Framework
-So long as Zend/Application.php is in your path, you should not need to do anything.
+ViMbAdmin requires the following third party libraries:
+
+* Zend Framework (V1.11 but other versions may work)
+* Doctrine (V1.2)
+ *Smarty (V3 but later versions of 2 may also work)
+
+These can be installed in the `vimbadmin/library` directory with an `svn chackout`. The following should help set them up for those using packaged versions:
+
+### Zend Framework
+
+So long as `Zend/Application.php` is in your path, you should not need to do anything.
 
 This should be the case with a package manager based install of Zend Framework. If not, then you can symlink the Zend directory to the ViMbAdmin library. For example, on Ubuntu 10.10:
 
-ln -s /usr/share/php/libzend-framework-php/Zend /usr/local/vimbadmin/library/Zend
-Doctrine
-So long as Doctrine.php is in your path, you should not need to do anything.
+    ln -s /usr/share/php/libzend-framework-php/Zend /usr/local/vimbadmin/library/Zend
 
-If not, then you can symlink the parent directory containing Doctrine.php to the ViMbAdmin library. For example:
 
-ln -s /path/to/doctrine/installation /usr/local/vimbadmin/library/Doctrine
-Smarty
-Again, ensure Smarty.class.php is in your path.
+### Doctrine
+
+So long as `Doctrine.php` is in your path, you should not need to do anything.
+
+If not, then you can symlink the parent directory containing `Doctrine.php` to the ViMbAdmin library. For example:
+
+    ln -s /path/to/doctrine/installation /usr/local/vimbadmin/library/Doctrine
+
+
+### Smarty
+
+Again, ensure `Smarty.class.php` is in your path.
 
 If not, then you can symlink the parent directory containing this file to the ViMbAdmin library. For example, on Ubuntu 10.10 you could:
 
-ln -s /usr/share/php/smarty /usr/local/vimbadmin/library/Smarty
-If you don't use the symlink method, you will need to update your vimbadmin/application/config/application.ini as follows (using the above Ubuntu 10.10 example):
+    ln -s /usr/share/php/smarty /usr/local/vimbadmin/library/Smarty
 
-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-; Smarty View
-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-...
-resources.smarty.plugins[] = APPLICATION_PATH "/../library/ViMbAdmin/Smarty/functions"
-resources.smarty.plugins[] = "/usr/share/php/smarty/plugins"
-resources.smarty.plugins[] = "/usr/share/php/smarty/sysplugins"
-Next Steps
-Please continue from the Set Up and Create the Database section of InstallUsingSubversion.
+If you don't use the symlink method, you will need to update your `vimbadmin/application/config/application.ini` as follows (using the above Ubuntu 10.10 example):
+
+    ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+    ; Smarty View
+    ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+    ...
+    resources.smarty.plugins[] = APPLICATION_PATH "/../library/ViMbAdmin/Smarty/functions"
+    resources.smarty.plugins[] = "/usr/share/php/smarty/plugins"
+    resources.smarty.plugins[] = "/usr/share/php/smarty/sysplugins"
+
+
+### Next Steps
+
+Please continue from the Set Up and Create the Database section of [[Install Using Subversion]].
