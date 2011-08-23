@@ -70,4 +70,4 @@ If you don't use the symlink method, you will need to update your `vimbadmin/app
 
 ### Next Steps
 
-Please continue from the Set Up and Create the Database section of [[Install Using Subversion]].
+Please continue from the Set Up and Create the Database section of [[Install Using Git]].
