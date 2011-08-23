@@ -12,6 +12,9 @@ To create a new relase, proceed as follows:
     $ git commit -a -m "Bumped version number to 0.3"
 
 
+**Update the CHANGELOG** for the new release.
+
+
 Once you're happy to release:
 
     $ git checkout master
