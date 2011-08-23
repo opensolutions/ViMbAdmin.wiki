@@ -4,7 +4,7 @@ ViMbAdmin was designed to be compatible with Postfix Admin.
 
 To use ViMbAdmin with your existing Postfix Admin database, you need to perform a small migration.
 
-Install ViMbAdmin from svn as described on [[Install Using Subversion]] and then replace the database creation step with the below.
+Install ViMbAdmin from Git as described on [[Install Using Git]] and then replace the database creation step with the below.
 
 ## Warning
 
