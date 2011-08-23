@@ -41,4 +41,11 @@ Now create a package for downloaders:
  
 and upload it to the Downloads section of GitHub.
 
+## Announcing the Release
+
+ViMbAdmin will alert administrators of new releases on log in. For this, you need to update:
+
+http://www.opensolutions.ie/open-source/vimbadmin/latest
+
+
 
