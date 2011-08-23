@@ -1,4 +1,4 @@
-# Introduction
+# Welcome to ViMbAdmin :: Virtual Mailbox Administration
 
 ViMbAdmin (pronounced vim-be-admin) is intended as a near slot in replacement for the popular but dated [Postfix Admin](http://postfixadmin.sourceforge.net/) application.
 
