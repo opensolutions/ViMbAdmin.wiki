@@ -35,4 +35,10 @@ Now we are really done and the release branch may be removed, since we don’t n
 
     $ git branch -d release-0.3
 
+Now create a package for downloaders:
+
+    git archive --format=tar --prefix=vimbadmin-0.3/ master | gzip >/tmp/vimbadmin-0.3.tar.gz
+ 
+and upload it to the Downloads section of GitHub.
+
 
