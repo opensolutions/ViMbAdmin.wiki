@@ -22,6 +22,13 @@ You can browse screenshots at: http://www.opensolutions.ie/open-source/vimbadmin
 * Installation from Git: [[Install Using Git]]
 * Migrate from Postfix Admin: [[Migrate From PostfixAdmin]]
 
+## Community and Discussion
+
+We have a mailing list for discussion on Google Groups where the developers are also present:
+
+* http://groups.google.com/group/vimbadmin-discuss
+
+
 ## Requirements
 
 * a mail server such as Postfix which supports virtual domains and mailboxes;
