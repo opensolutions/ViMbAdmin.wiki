@@ -28,6 +28,9 @@ We have a mailing list for discussion on Google Groups where the developers are 
 
 * http://groups.google.com/group/vimbadmin-discuss
 
+Latest news is posted at:
+
+* http://www.opensolutions.ie/blog/category/vimbadmin/ ([RSS feed](http://www.opensolutions.ie/blog/category/vimbadmin/feed/))
 
 ## Requirements
 
