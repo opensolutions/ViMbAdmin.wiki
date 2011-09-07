@@ -118,7 +118,7 @@ Your database is now ready.
 
 Now edit `vimbadmin/application/config/application.ini` and configure all parameters in the `[user]` section (except `securitysalt` - it's easier to do that later).
 
-## Filesystem Parmissions
+## Filesystem Permissions
 
 The web server user will need write access to `vimbadmin/var/`. On Debian / Ubuntu this is `www-data` but change as appropriate for your system:
 
