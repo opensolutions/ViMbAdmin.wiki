@@ -162,4 +162,9 @@ Once you click save, you're done! Log in and work away.
 
 The next step is configuring a fully fledged mail system (Postfix, Dovecot for example) to use the above.
 
-We'll write up an howto for this in time. Meanwhile, there are a number of howto documents for Postfix Admin which you can use.
+We'll write up an howto for this in time. Meanwhile, there are a number of howto documents for Postfix Admin which you can use such as:
+
+* http://wiki.dovecot.org/HowTo/DovecotLDAPostfixAdminMySQL
+* http://www.karlkatzke.com/centos-postfix-dovecot-spamassassin-postfixadmin-and-squirrelmail/
+* http://en.gentoo-wiki.com/wiki/Mail_server_using_Postfix_and_Dovecot
+
