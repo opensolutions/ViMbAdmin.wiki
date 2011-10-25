@@ -2,7 +2,7 @@
 
 ![ViMbAdmin Logo](https://github.com/opensolutions/ViMbAdmin/blob/develop/data/logo/logo_250x80.jpg?raw=true)
 
-ViMbAdmin (pronounced vim-be-admin and meaning Virtual Mailbox Administration) is intended as a near slot in replacement for the popular but dated [Postfix Admin](http://postfixadmin.sourceforge.net/) application.
+ViMbAdmin (pronounced vim-be-admin and meaning Virtual Mailbox Administration) is intended as an alternative to (and a near slot in replacement) for the popular but dated [Postfix Admin](http://postfixadmin.sourceforge.net/) application.
 
 It has been developed by [Open Solutions](http://www.opensolutions.ie/), a company based in Dublin, Ireland specialising in PHP web application development, Linux and UNIX system administration and ISP grade networking and we are releasing it under a GPL V3 license. It is written in PHP using the [Zend Framework](http://framework.zend.com/), [Doctrine ORM](http://www.doctrine-project.org/) and [Smarty](http://www.smarty.net/) with [JQuery](http://www.jquery.com/) on the frontend.
 
