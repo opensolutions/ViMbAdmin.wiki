@@ -20,7 +20,7 @@ As it stands, there are two branches of interest:
 
 Regularly *pulling* from either will keep you up to date.
 
-If you plan to use *master* then nothign further is required. To use *develop*, switch your clone to that branch:
+If you plan to use *master* then nothing further is required. To use *develop*, switch your clone to that branch:
 
     cd /usr/local/vimbadmin
     git checkout develop
@@ -76,7 +76,7 @@ If not, then you can symlink the parent directory containing this file to the Vi
 
     ln -s /usr/share/php/smarty /usr/local/vimbadmin/library/Smarty
 
-If you don't use the symlink method, you will need to update your `vimbadmin/application/config/application.ini` as follows (using the above Ubuntu 10.10 example):
+If you don't use the symlink method, you will need to update your `vimbadmin/application/configs/application.ini` as follows (using the above Ubuntu 10.10 example):
 
     ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
     ; Smarty View
@@ -98,17 +98,17 @@ Log into your MySQL (or other) database and create a new user and database:
 
 Change the host as appropriate above and chose a secure random password.
 
-We need to edit `ViMbAdmin/application/config/application.ini`` and set the Doctrine DSN string.
+We need to edit `vimbadmin/application/configs/application.ini`` and set the Doctrine DSN string.
 
 First copy the dist version to the real version:
 
-    cp ViMbAdmin/application/configs/application.ini.dist ViMbAdmin/application/configs/application.ini
+    cp vimbadmin/application/configs/application.ini.dist vimbadmin/application/configs/application.ini
 
 Using the above example, we'd set the following:
 
     resources.doctrine.connection_string = "mysql://vimbadmin:password@127.0.0.1/vimbadmin"
 
-Now, move into the bin directory: `cd ViMbAdmin/bin` and execute:
+Now, move into the bin directory: `cd vimbadmin/bin` and execute:
 
     ./doctrine-cli.php create-tables
 
@@ -116,7 +116,7 @@ Your database is now ready.
 
 ## Configure the System
 
-Now edit `vimbadmin/application/config/application.ini` and configure all parameters in the `[user]` section (except `securitysalt` - it's easier to do that later).
+Now edit `vimbadmin/application/configs/application.ini` and configure all parameters in the `[user]` section (except `securitysalt` - it's easier to do that later).
 
 ## Filesystem Permissions
 
@@ -150,7 +150,7 @@ You may need to edit the above if you're using a different URL or file system pa
 
 ## Welcome to Your New ViMbAdmin Installation!
 
-You should now be greeted with a page welcoming you. If you didn't set the security salt above, then the installer will provide a random string. Place this in `vimbadmin/application/config/application.ini` before continuing. If you did set it, then enter it in the Security Salt input box.
+You should now be greeted with a page welcoming you. If you didn't set the security salt above, then the installer will provide a random string. Place this in `vimbadmin/application/configs/application.ini` before continuing. If you did set it, then enter it in the Security Salt input box.
 
 This is a security step to ensure that only the person performing the installation can create a super administrator.
 
