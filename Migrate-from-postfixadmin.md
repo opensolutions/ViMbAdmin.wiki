@@ -24,9 +24,9 @@ The MySQL migrations needed are as follows (YMMV):
     // set one of your admin users to be a super
     
     ALTER TABLE  `alias` DROP PRIMARY KEY , ADD UNIQUE  `address` (  `address` );
-    ALTER TABLE  `alias` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST
+    ALTER TABLE  `alias` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;
     
-    ALTER TABLE  `domain` DROP PRIMARY KEY , ADD UNIQUE  `domain` (  `domain` )
+    ALTER TABLE  `domain` DROP PRIMARY KEY , ADD UNIQUE  `domain` (  `domain` );
     ALTER TABLE  `domain` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;
     
     ALTER TABLE  `domain_admins` DROP  `active`;
