@@ -21,6 +21,7 @@ You can browse screenshots at: http://www.opensolutions.ie/open-source/vimbadmin
 * Installation from packages: [[Installation Instructions]]
 * Installation from Git: [[Install Using Git]]
 * Migrate from Postfix Admin: [[Migrate From PostfixAdmin]]
+* Migrate from Postfix Admin: [[Postfix - MySQL Integration]]
 
 ## Community and Discussion
 
