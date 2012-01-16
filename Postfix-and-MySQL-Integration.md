@@ -34,7 +34,7 @@ ViMbAdmin supports all of the above also and you can use equivalent MySQL maps f
 We reference three files above. The following are example contents for ViMbAdmin:
 
 
-### `/etc/postfix/mysql/virtual_alias_maps.cf`
+### /etc/postfix/mysql/virtual_alias_maps.cf
 
 For Postfix < 2.2:
 
@@ -58,7 +58,7 @@ Postfix 2.2. and later has a new `query` parameter allowing the more compact:
 
 The following examples are show for Postfix >= 2.2.
 
-### `/etc/postfix/mysql/virtual_domains_maps.cf`
+### /etc/postfix/mysql/virtual_domains_maps.cf
 
     user = vimbadmin
     password = password
@@ -67,7 +67,7 @@ The following examples are show for Postfix >= 2.2.
     query = SELECT domain FROM domain WHERE domain = '%s' AND backupmx = '0' AND active = '1'
 
 
-### `/etc/postfix/mysql/virtual_mailbox_maps.cf`
+### /etc/postfix/mysql/virtual_mailbox_maps.cf
 
 
     user = vimbadmin
