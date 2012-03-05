@@ -9,8 +9,8 @@ To create a new relase, proceed as follows:
     $ joe library/ViMbAdmin/Version.php
     (now edit the version and save)
     
-    $ bin/minify.php --version X
-    (create new feshly pressed CSS and JS files - don't forget to update the header.tpl)
+    $ library/Minify/minify.php --conf bin/minify-options.php --version X
+
     $ git commit -a -m "Bumped version number to 0.3"
 
 
