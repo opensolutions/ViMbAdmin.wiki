@@ -1,3 +1,4 @@
+# Config files for full domain aliasing
 ## Aim
 
 Allow the use of whole domain redirection, ie all @domain2.com go to @domain.com and will only be accepted if the address exists in domain.com. The below config files also use [amavisd for AV scanning and content filtering](https://help.ubuntu.com/community/PostfixAmavisNew) as well as [patching the postfix source](http://www.howtoforge.com/virtual-users-and-domains-with-postfix-courier-mysql-and-squirrelmail-ubuntu-11.10) for quota usage.
