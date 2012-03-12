@@ -14,7 +14,7 @@ mysql-virtual_domain_forwardings.cf
     user = <DB USER>
     password = <PASSWORD>
     dbname = <DB NAME>
-    query= SELECT SUBSTRING(goto,LOCATE('@',goto)) as goto FROM alias WHERE address='*@%d' AND 1 = (SELECT count(domain) FROM mailbox WHERE local_part='%u' AND domain =(SELECT SUBSTRING(goto,LOCATE('@',got$
+    query= SELECT SUBSTRING(goto,LOCATE('@',goto)) as goto FROM alias WHERE address='*@%d' AND 1 = (SELECT count(domain) FROM mailbox WHERE local_part='%u' AND domain =(SELECT SUBSTRING(goto,LOCATE('@',goto)+1) as goto FROM alias WHERE address='*@%d'))
 hosts = 127.0.0.1
 
 mysql-virtual_email2email.cf
