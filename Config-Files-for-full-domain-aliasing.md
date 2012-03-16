@@ -15,7 +15,7 @@ mysql-virtual_domain_forwardings.cf
     password = <PASSWORD>
     dbname = <DB NAME>
     query= SELECT SUBSTRING(goto,LOCATE('@',goto)) as goto FROM alias WHERE address='*@%d' AND 1 = (SELECT count(domain) FROM mailbox WHERE local_part='%u' AND domain =(SELECT SUBSTRING(goto,LOCATE('@',goto)+1) as goto FROM alias WHERE address='*@%d'))
-hosts = 127.0.0.1
+    hosts = 127.0.0.1
 
 mysql-virtual_email2email.cf
 
@@ -24,6 +24,7 @@ mysql-virtual_email2email.cf
     dbname = <DB NAME>
     dbname = vimbadmin
     query = SELECT username FROM mailbox WHERE username='%s'
+    hosts = 127.0.0.1
 
 mysql-virtual_forwardings.cf
 
@@ -99,7 +100,7 @@ main.cf
     smtpd_tls_key_file = /etc/postfix/smtpd.key
     virtual_create_maildirsize = yes
     virtual_maildir_extended = yes
-    proxy_read_maps = $local_recipient_maps $mydestination $virtual_alias_maps $virtual_alias_domains $virtual_mailbox_maps $virtual_mailbox_domains $relay_recipient_maps $relay_domains $canonical_maps $se$
+    proxy_read_maps = $local_recipient_maps $mydestination $virtual_alias_maps $virtual_alias_domains $virtual_mailbox_maps $virtual_mailbox_domains $relay_recipient_maps $relay_domains $canonical_maps $sender_canonical_maps $recipient_canonical_maps $relocated_maps $transport_maps $mynetworks $virtual_mailbox_limit_maps
     virtual_transport = dovecot
     dovecot_destination_recipient_limit = 1
     readme_directory = /usr/share/doc/postfix
