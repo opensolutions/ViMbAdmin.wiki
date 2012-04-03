@@ -1,24 +1,13 @@
 
-## Set Up and Create the Database
+Most updates just require you to untar the new distribution over your existing files (`application.ini` and `.htaccess` files will not be affected).
 
-Log into your MySQL (or other) database and create a new user and database:
+If you're using Git, just do a `git pull`.
 
-    mysql> CREATE DATABASE `vimbadmin`;
-    mysql> GRANT ALL ON `vimbadmin`.* TO `vimbadmin`@`127.0.0.1` IDENTIFIED BY 'password';
-    mysql> FLUSH PRIVILEGES;
+**However:** if the change log indicates that a database migration is required, you need to proceed as below.
 
-Change the host as appropriate above and chose a secure random password.
+## Database Migrations
 
-We need to edit `vimbadmin/application/configs/application.ini`` and set the Doctrine DSN string.
+Database migrations are simple. After you update the files, just execute (from the main application directory):
 
-First copy the dist version to the real version:
+    ./bin/doctrine-cli.php migrate
 
-    cp vimbadmin/application/configs/application.ini.dist vimbadmin/application/configs/application.ini
-
-Using the above example, we'd set the following:
-
-    resources.doctrine.connection_string = "mysql://vimbadmin:password@127.0.0.1/vimbadmin"
-
-Now, move into the bin directory: `cd vimbadmin/bin` and execute:
-
-    ./doctrine-cli.php create-tables
