@@ -17,4 +17,4 @@ To add access restriction to this, add the following clause to the end of the ab
 
     AND ( access_restriction = 'BOTH' OR access_restriction = UPPER( '%Ls' ) )
 
-You can also read [Dovecot's own documentation](http://wiki.dovecot.org/Authentication/RestrictAccess).
+You can also read [Dovecot's own documentation](http://wiki2.dovecot.org/Authentication/RestrictAccess).
