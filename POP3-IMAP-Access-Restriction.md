@@ -6,7 +6,7 @@ Some administrators may want to force their users to either of POP3 or IMAP. For
 The actual implementation of this is very much mail server dependent. I have implemented and tested on Dovecot 2 so far and would appreciate the equivalent documentation for other servers to add to this page.
 
 
-h2. Implementing Access Restrictions on Dovecot 2
+## Implementing Access Restrictions on Dovecot 2
 
 The access restrictions are implemented during user authentication with the SQL backend. A typical _ViMbAdmin_ authentication configuration would be:
 
@@ -17,3 +17,4 @@ To add access restriction to this, add the following clause to the end of the ab
 
     AND ( access_restriction = 'BOTH' OR access_restriction = UPPER( '%Ls' ) )
 
+You can also read [Dovecot's own documentation](http://wiki.dovecot.org/Authentication/RestrictAccess).
