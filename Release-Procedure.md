@@ -2,6 +2,14 @@ For our Git workflow, we follow the scheme described in: http://nvie.com/posts/a
 
 To create a new relase, proceed as follows:
 
+# Database Migrations
+
+If there are database migrations, ensure you have:
+
+* noted this in the CHANGELOG
+* increased the minor version
+* updated the `application.ini.dist` `migration_version` parameter in `[production]` to the latest migration.
+
 # Creating a New Release
 
     $ git checkout -b release-0.3 develop
