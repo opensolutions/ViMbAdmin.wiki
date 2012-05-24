@@ -60,7 +60,7 @@ Additional features include:
   * set default values for quotas, number of mailboxes and aliases for domain creation;
   * added additional columns to the mailbox schema (including UID, GID, homedir and maildir);
   * templated welcome and settings email for users;
-* either plain or MD5 mailbox password support;
+* many many many password schemes supported - see [[Password Schemes]];
 * admin users table is secured with salted SHA passwords;
 * Forgotten Password / Password Reset function for admins;
 
