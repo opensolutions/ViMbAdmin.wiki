@@ -24,7 +24,7 @@ The access restrictions are implemented during user authentication with the SQL 
 
 To add access restriction to this, add the following clause to the end of the above:
 
-    AND ( access_restriction = 'ALL' OR LOCATE( access_restriction, '%Ls' ) > 0 )
+    AND ( access_restriction = 'ALL' OR LOCATE( '%Ls', access_restriction ) > 0 )
 
 The above will result in a valid authentication for a given service (`%Ls` is the service name in lower case and for Dovecot is typically `smtp`, `imap` or `pop3`) if the user has no access restrictions (`ALL`) or if the service under consideration is one of the user's allowed services.
 
@@ -32,4 +32,3 @@ You can also read the following Dovecot pages:
 
 * [Dovecot's access restriction documentation](http://wiki2.dovecot.org/Authentication/RestrictAccess).
 * [Dovecot's variable documentation](http://wiki2.dovecot.org/Variables).
-
