@@ -66,3 +66,17 @@ We have made some modifications over time to our Postfix Admin mailbox table. Yo
       UNIQUE KEY `username` (`username`),
       KEY `domain_idx` (`domain`)
     );
+
+
+And create a new `token` table:
+
+    CREATE TABLE `token` (
+        `id` bigint(20) NOT NULL auto_increment,
+        `username` varchar(255) NOT NULL,
+        `type` varchar(255) default NULL,
+        `token` varchar(64) default NULL,
+        `rid` varchar(64) default NULL,
+        `created_at` datetime NOT NULL,
+        PRIMARY KEY  (`id`),
+        KEY `username_idx` (`username`)
+    );
