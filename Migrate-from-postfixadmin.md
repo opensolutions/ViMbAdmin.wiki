@@ -59,6 +59,7 @@ We have made some modifications over time to our Postfix Admin mailbox table. Yo
       `homedir` varchar(255) DEFAULT NULL,
       `uid` bigint(20) DEFAULT NULL,
       `gid` bigint(20) DEFAULT NULL,
+      `access_restriction` varchar(100) DEFAULT NULL,
       `created` datetime NOT NULL,
       `modified` datetime NOT NULL,
       PRIMARY KEY (`id`),
