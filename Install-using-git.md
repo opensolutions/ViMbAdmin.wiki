@@ -29,9 +29,9 @@ If you plan to use *master* then nothing further is required. To use *develop*, 
 
 ViMbAdmin requires the following third party libraries:
 
-* Zend Framework (V1.11 but other versions may work)
+* Zend Framework (V1.11 but other versions may work, Version 1.10 in Debian 6.0 seems working, tested 2012/11/04)
 * Doctrine (V1.2)
- *Smarty (V3 but later versions of 2 may also work)
+* Smarty (V3 but later versions of 2 may also work. Version in Debian 6.0 is not working tested 2012/11/04)
 
 You can install / use third party libraries directly into ViMbAdmin's `library/` directory from SVN externals or link to existing copies elsewhere on your system. The following subsections explain each option.
 
@@ -67,6 +67,9 @@ If not, then you can symlink the parent directory containing `Doctrine.php` to t
 
     ln -s /path/to/doctrine/installation /usr/local/vimbadmin/library/Doctrine
 
+In Debian 6.0:
+
+    ln -s /usr/share/php/Doctrine/lib /usr/local/vimbadmin/library/Doctrine
 
 **Smarty**
 
@@ -75,6 +78,10 @@ Again, ensure `Smarty.class.php` is in your path.
 If not, then you can symlink the parent directory containing this file to the ViMbAdmin library. For example, on Ubuntu 10.10 you could:
 
     ln -s /usr/share/php/smarty /usr/local/vimbadmin/library/Smarty
+
+In Debian :
+
+    ln -s/usr/share/php/smarty/libs /usr/local/vimbadmin/library/Smarty
 
 If you don't use the symlink method, you will need to update your `vimbadmin/application/configs/application.ini` as follows (using the above Ubuntu 10.10 example):
 
@@ -147,6 +154,16 @@ You need to tell Apache where to find ViMbAdmin and what URL it should be served
     </Directory>
 
 You may need to edit the above if you're using a different URL or file system path. Reload Apache and you can now browse to your new installation.
+
+## Set Up Lighttpd
+
+Alternatively with Lighttpd : You need to tell lighty where to find ViMbAdmin and what URL it should be served under. In this example, we're going to serve it from `/vimbadmin` (e.g. www.example.com/vimbadmin`). As such, we create an alias as follows on our web server configuration:
+
+        url.rewrite = (
+                "^/vimbadmin/(.*)\.(.+)$" => "$0",
+                "^/vimbadmin/(.+)/?$" => "/vimbadmin/index.php/$1"
+        )       
+        alias.url = ( "/vimbadmin" => "/usr/local/vimbadmin/public" )
 
 ## Welcome to Your New ViMbAdmin Installation!
 
