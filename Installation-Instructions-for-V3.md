@@ -112,3 +112,43 @@ Use whatever means you like to create a database and user for IXP Manager. For e
     mysql> FLUSH PRIVILEGES;
 
 
+# Configuring ViMbAdmin
+
+This is probably the most crucial and involved step.
+
+You'll find a sample configuration file in `application/config` which you should now copy as follows:
+
+    cp application/config/application.ini.dist application/config/application.ini
+
+You now need to edit that file which is commented in detail. Get a cup of coffee first and make sure you read right through it!
+
+# Setting up the Database
+
+We now need to use Doctrine to set up the tables (schema).
+
+## Setting the Application Environment
+
+A lot of the tools in `bin/` make use of `bin/utils.inc` which reads the application environment (`APPLICATION_ENV`) from `public/.htaccess` and this environment should correspond to the section in `application/config/application.ini` that you wish to use (e.g. `production`, `development`, etc).
+
+Even if you plan to set these details in an Apache virtual host configuration, create this `.htaccess` file anyway so `utils.inc` can read the intended environment:
+
+    cp public/.htaccess.dist public/.htaccess
+
+and then edit as appropriate.
+
+
+## Creating the Schema
+
+If everything is set up correctly, the following (assuming you are in the `bin/` directory) should created your database:
+
+    ./doctrine2-cli.php orm:schema-tool:create
+    ATTENTION: This operation should not be executed in a production environment.
+    
+    Creating database schema...
+    Database schema created successfully!
+
+
+# Creating an Administrative User
+
+If everything has worked, loading your new ViMbAdmin installation in your browser should open a final steps installation page where you create an administrative user. Just follow the instructions. If it does not appear automatically, goto `http://yourserver/install-apth/auth/setup`.
+
