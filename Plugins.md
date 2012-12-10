@@ -7,7 +7,7 @@ There are two types of plugins:
 
 ## Examples 
 
-1. System Plugin - [Access Permissions](Plugin-Example:-Access-Permissions)
+1. System Plugin - [Access Permissions](https://github.com/opensolutions/ViMbAdmin/wiki/Plugin-Example:-Access-Permissions)
 
 
 ## Available Hooks
