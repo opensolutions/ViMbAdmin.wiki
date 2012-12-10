@@ -7,7 +7,7 @@ There are two types of plugins:
 
 ## Examples 
 
-1. System PLugin - (Access Permissions)[Plugin-Example:-Access-Permissions]
+1. System PLugin - [Access Permissions](Plugin-Example:-Access-Permissions)
 
 
 ## Available Hooks
