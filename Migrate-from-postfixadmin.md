@@ -36,7 +36,7 @@ The MySQL migrations needed are as follows (YMMV):
     
     ALTER TABLE  `log` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;
     ALTER TABLE  `log` ADD INDEX  `username` (  `username` );
-    ALTER TABLE  `log` ADD INDEX  `domain` (  `domain` )
+    ALTER TABLE  `log` ADD INDEX  `domain` (  `domain` );
     
     ALTER TABLE  `mailbox` DROP PRIMARY KEY , ADD UNIQUE  `username` (  `username` );
     ALTER TABLE  `mailbox` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;
