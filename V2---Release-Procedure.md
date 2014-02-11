@@ -1,3 +1,7 @@
+------------------
+#### Applies to ViMbAdmin v2 only! Deprecated in favour of ViMbAdmin v3.
+------------------
+
 For our Git workflow, we follow the scheme described in: http://nvie.com/posts/a-successful-git-branching-model/.
 
 To create a new relase, proceed as follows:
