@@ -1,3 +1,7 @@
+------------------
+#### Applies to ViMbAdmin v2 only! Deprecated in favour of ViMbAdmin v3.
+------------------
+
 # Password Schemes
 
 ViMbAdmin supports many password schemes - see the following extract from `application.ini.dist`:
