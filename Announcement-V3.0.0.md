@@ -1,0 +1,1 @@
+Placeholder for the v3.0.0 announcement.
