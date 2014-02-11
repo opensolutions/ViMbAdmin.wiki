@@ -1,3 +1,7 @@
+------------------
+#### Applies to ViMbAdmin v2 only! Deprecated in favour of ViMbAdmin v3.
+------------------
+
 ViMbAdmin is intended to be integrated with an MTA (and a IMAP / POP3 daemon) via SQL lookups. This document explains how to integrate ViMbAdmin on MySQL with Postfix. The instructions should be similar for other database backends.
 
 ## Requirements
