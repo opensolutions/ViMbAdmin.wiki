@@ -1,3 +1,7 @@
+------------------
+#### Applies to ViMbAdmin v2 only! Deprecated in favour of ViMbAdmin v3.
+------------------
+
 This document is a step by step installation howto using a Git clone.
 
 This document should work for any Linux / UNIX based system with Apache / MySQL / PHP5.
