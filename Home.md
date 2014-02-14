@@ -10,7 +10,7 @@
   * [Configuration Reference](Configuration)
   * [Complete Installation Example with Ubuntu](Mail-System-Install-on-Ubuntu)
 * Migrations
-  * [Migrating from PostfixAdmin](Migrate-from-Postfix)
+  * [Migrating from PostfixAdmin](Migrate-from-Postfix-Admin)
   * [Migrating from ViMbAdmin2](Migrate-from-ViMbAdmin2)
 * Enabling and Configuring Additional Features
   * [Archiving Mailboxes](Archiving-Mailboxes)
