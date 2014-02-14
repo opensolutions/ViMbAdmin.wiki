@@ -2,7 +2,7 @@ This document is a step by step guide to installing ViMbAdmin from various sourc
 
 ## Requirements
 
-* PHP >= 5.3;
+* PHP >= 5.4;
 * [PHP Composer](https://getcomposer.org/download/);
 * Git (`apt-get install git` or `yum install git-core`) and Subversion (`apt-get install subversion`);
 * A database - we officially support MySQL / MariaDB but any database supported by [Doctrine2 DBAL](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) should work fine;
