@@ -26,6 +26,8 @@ export INSTALL_PATH=/srv/vimbadmin
 
 You can install ViMbAdmin is a number of ways. In all cases you need PHP Composer installed (see requirements above).
 
+**NB: PHP 5.4 is a _requirement_ for ViMbAdmin V3. It will _NOT_ work with PHP 5.3.**
+
 1. Via PHP Composer:
 
    ```sh
@@ -46,7 +48,7 @@ You can install ViMbAdmin is a number of ways. In all cases you need PHP Compose
    composer install
    ```
 
-3. Via tarball:
+3. Via tarball (this method is discouraged as it will make updating more difficult): 
    
    Find the latest release of ViMbAdmin from [GitHub here](https://github.com/opensolutions/ViMbAdmin/releases). Find the URL of the `tar.gz` bundle and *(changing filenames as appropriate)*:
    
