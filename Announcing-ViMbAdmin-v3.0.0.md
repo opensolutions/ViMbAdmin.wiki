@@ -15,4 +15,4 @@ ViMbAdmin v3 represents a root and branch upgrade from v2 and includes:
   * ability to show mailbox sizes;
   * ability to delete mailboxes from the file system.
 
-We also have a new homepage with sreenshots and a live demo: http://www.vimbadmin.net/
+We also have a new homepage with screenshots and a live demo: http://www.vimbadmin.net/
