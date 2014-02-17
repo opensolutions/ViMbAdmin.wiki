@@ -7,6 +7,7 @@
   * [[Announcing-ViMbAdmin-v3.0.0]]
 * Installation
   * [Installation Instructions](Installation)
+  * [Updating Instructions](Updating)
   * [Configuration Reference](Configuration)
   * [Complete Installation Example with Ubuntu](Mail-System-Install-on-Ubuntu)
 * Migrations
