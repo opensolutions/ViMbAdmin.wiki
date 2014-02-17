@@ -7,7 +7,13 @@ We have tested a basic install with some features on PostgreSQL and it has worke
 We [referenced Ubuntu's documentation for a primer on PostgreSQL](https://help.ubuntu.com/community/PostgreSQL
 ) for this.
 
-First, create your user and database:
+Ensure you have installed the PHP PostgreSQL module:
+
+```sh 
+sudo apt-get install php5-pgsql
+```
+
+Then, create your user and database:
 
 ```sh
 sudo -u postgres createuser -D -A -P vimbadmin
