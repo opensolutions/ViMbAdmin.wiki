@@ -11,7 +11,7 @@ ViMbAdmin v3 represents a root and branch upgrade from v2 and includes:
   * new plugin architecture;
   * mailbox archiving;
   * improved quota support;
-  * now using Composer for dependancy management;
+  * now using Composer for dependency management;
   * ability to show mailbox sizes;
   * ability to delete mailboxes from the file system.
 
