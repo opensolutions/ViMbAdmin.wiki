@@ -8,7 +8,7 @@ The general process is:
 
 2\. Using Git, checkout the next version up from yours. All versions are tagged `x.y.z`. 
 
-```sh
+```
 # move to the directory where you have installed ViMbAdmin
 cd /path/to/vimbadmin
 # fetch any new objects (does not affect any files!)
@@ -16,6 +16,7 @@ git fetch
 # now, you can switch to the next version - let's assume our current version 
 # is 3.0.2 and the next version is 3.0.3
 git checkout 3.0.3
+```
 
 3\. Ensure your external libraries are in sync via: 
 
