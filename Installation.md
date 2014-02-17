@@ -73,6 +73,8 @@ chown -R www-data: $INSTALL_PATH/var
  
 ViMbAdmin requires a backend database. We use the Doctrine2 DBAL and ORM so, in theory, any of the [databases that Doctrine2 DBAL supports](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) should work fine. We tend to use MySQL / MariaDB exclusively for testing and production so these instructions relate to that.
 
+**Instructions for other databases:** [PostgreSQL](Install-Database-PostgreSQL); [SQLite](Install-Database-SQLite)
+
 Log into your MySQL (or other) database and create a new user and database:
 
 ```sql
