@@ -15,6 +15,12 @@ When this is checked, the mailbox is purged as normal but:
 * and it will be marked as inactive and so will not accept any emails.
 
 
+This feature must be explicitly enabled by setting the following in `application.ini`:
+
+```ini
+mailbox_deletion_fs_enable = true
+```
+
 ### Deleting the Mailboxes
 
 
