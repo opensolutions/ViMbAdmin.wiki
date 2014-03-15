@@ -22,6 +22,7 @@
 * [Plugins](Plugins)
   * [Access Permissions](Plugins:-Access-Permissions)
 * [[Skinning]]
+* [[Third Party Applications]]
 * Old Documentation
   * ViMbAdmin V2.x.x
     * [Installation Instructions](V2---Installation-instructions)
