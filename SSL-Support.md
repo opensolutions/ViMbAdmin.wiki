@@ -21,4 +21,4 @@ with the following nginx config:
         return 301 https://$server_name$request_uri;
     }
 
-See #77 for reference.
+See issue [#77](https://github.com/opensolutions/ViMbAdmin/issues/77) for reference.
