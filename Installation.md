@@ -45,7 +45,7 @@ You can install ViMbAdmin is a number of ways. In all cases you need PHP Compose
    ```sh
    git clone https://github.com/opensolutions/ViMbAdmin.git $INSTALL_PATH
    cd $INSTALL_PATH
-   composer install
+   composer install --dev
    ```
 
 3. Via tarball (this method is discouraged as it will make updating more difficult): 
