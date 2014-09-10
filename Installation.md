@@ -15,6 +15,10 @@ You'll also need various PHP5 libraries:
 apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php5-gettext libapache2-mod-php5
 ```
 
+### Note ###
+
+* PHP 5.4 is a **requirement** for ViMbAdmin V3. It will **NOT** work with PHP 5.3.
+* Due to the size of some dependencies, it might be necessary to increase Composer's timeout, [as described here](https://getcomposer.org/doc/03-cli.md#composer-process-timeout).
 
 ## Installation
 
@@ -25,8 +29,6 @@ export INSTALL_PATH=/srv/vimbadmin
 ```
 
 You can install ViMbAdmin is a number of ways. In all cases you need PHP Composer installed (see requirements above).
-
-**NB: PHP 5.4 is a _requirement_ for ViMbAdmin V3. It will _NOT_ work with PHP 5.3.**
 
 1. Via PHP Composer:
 
