@@ -39,6 +39,7 @@ We will list available hooks here. Please open a pull request to add additional 
 * Other Actions
   * `alias_toggleActive_preflush` 
   * `alias_toggleActive_postflush`
+  * `alias_toggleActive_preToggle`
   
 ### Hooks for Mailboxes
 
