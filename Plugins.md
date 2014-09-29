@@ -39,7 +39,7 @@ We will list available hooks here. Please open a pull request to add additional 
 * Other Actions
   * `alias_toggleActive_preflush` 
   * `alias_toggleActive_postflush`
-  * `alias_toggleActive_preToggle`
+  * `alias_toggleActive_preToggle` - can be used to check if the alias is allowed to be toggled
   
 ### Hooks for Mailboxes
 
