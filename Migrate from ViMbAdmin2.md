@@ -35,7 +35,7 @@ In June 2014, [@dustinfarris](https://github.com/dustinfarris) provided the foll
     FROM vimbold.domain;
     ```
 
-*  Copy over the old mailboxes:
+*  Copy over the old mailboxes:  
     
     ```sql
     INSERT INTO vimbadmin.mailbox 
@@ -47,6 +47,8 @@ In June 2014, [@dustinfarris](https://github.com/dustinfarris) provided the foll
     FROM vimbold.mailbox old 
     JOIN vimbadmin.domain ON vimbadmin.domain.domain = old.domain;
     ```
+
+(if the mailbox copy complains about character encoding refer to NOTE at https://github.com/opensolutions/ViMbAdmin/issues/91 to fix it previously)  
 
 * Copy old aliases:
     
