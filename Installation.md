@@ -85,6 +85,8 @@ GRANT ALL ON `vimbadmin`.* TO `vimbadmin`@`localhost` IDENTIFIED BY 'password';
 FLUSH PRIVILEGES;
 ```
 
+**NB: 2015-02-02 - due to [#124](https://github.com/opensolutions/ViMbAdmin/issues/124), the database currently needs to be called `vimbadmin`.**
+
 Change the host as appropriate above and chose a secure random password. Note the host, database name, user and password for later.
 
 ## Configuration
@@ -228,4 +230,3 @@ There are a number of howto documents for Postfix Admin which you can use such a
 * http://wiki.dovecot.org/HowTo/DovecotLDAPostfixAdminMySQL
 * http://www.karlkatzke.com/centos-postfix-dovecot-spamassassin-postfixadmin-and-squirrelmail/
 * http://en.gentoo-wiki.com/wiki/Mail_server_using_Postfix_and_Dovecot
-
