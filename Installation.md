@@ -196,6 +196,43 @@ url.rewrite = (
 alias.url = ( "/vimbadmin" => "/srv/vimbadmin/public" )
 ```
 
+### Nginx
+
+You need to tell nginx to find ViMbAdmin and what URL it should be served under. In this example, we're going to serve it from a custom server name (e.g. `http://vimbadmin.example.com`). As such, we create a virtual host config file as follows on our web server configuration:
+
+```nginx
+server {
+    listen      80;
+    server_name vimbadmin.example.com;
+    root        /opt/vimbadmin/public;
+
+    index index.php;
+
+    # Logs
+    access_log  /var/log/vimbadmin/access.log;
+    error_log   /var/log/vimbadmin/error.log;
+
+    location / {
+        try_files $uri $uri/ /index.php?$args;
+    }
+
+    # Pass the PHP scripts to FastCGI server
+    location ~ \.php$ {
+        # Prevent Zero-day exploit
+        try_files $uri =404;
+
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        #NOTE: You should have "cgi.fix_pathinfo = 0;" in php.ini
+
+        fastcgi_pass    unix:/var/run/php5-fpm.sock;
+        fastcgi_index   index.php;
+        fastcgi_param   SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include         fastcgi_params;
+    }
+}
+```
+
+
 ## Welcome to Your New ViMbAdmin Installation
 
 You should now be greeted with a page welcoming you. If you didn't set the security salt above, then the installer will provide random strings for these. Place this in `vimbadmin/application/configs/application.ini` as instructed before continuing. If you did set it, then enter it in the Security Salt input box.
