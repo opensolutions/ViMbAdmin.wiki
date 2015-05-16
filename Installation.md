@@ -15,6 +15,10 @@ You'll also need various PHP5 libraries:
 apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php-gettext libapache2-mod-php5
 ```
 
+For FreeBSD, the complete list of packages you will need to get started is this:
+```php-composer php55 php55-ctype php55-filter php55-gettext php55-hash php55-json php55-mcrypt php55-openssl php55-phar php55-pdo php55-pdo_YOURDATABASETYPE php55-YOURDATABASETYPE```
+These can be installed using ```pkg``` or ```portmaster```.
+
 ### Note ###
 
 * PHP 5.4 is a **requirement** for ViMbAdmin V3. It will **NOT** work with PHP 5.3.
