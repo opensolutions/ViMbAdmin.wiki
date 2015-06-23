@@ -168,15 +168,6 @@ Alias /vimbadmin /srv/vimbadmin/public
     
     # For Apache >= 2.4
     # Require all granted    
-
-    SetEnv APPLICATION_ENV production
-
-    RewriteEngine On
-    RewriteCond %{REQUEST_FILENAME} -s [OR]
-    RewriteCond %{REQUEST_FILENAME} -l [OR]
-    RewriteCond %{REQUEST_FILENAME} -d
-    RewriteRule ^.*$ - [NC,L]
-    RewriteRule ^.*$ /vimbadmin/index.php [NC,L]
 </Directory>
 ```
 
