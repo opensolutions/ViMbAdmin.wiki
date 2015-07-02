@@ -160,7 +160,7 @@ Alias /vimbadmin /srv/vimbadmin/public
 
 <Directory /srv/vimbadmin/public>
     Options FollowSymLinks
-    AllowOverride None
+    AllowOverride FileInfo
     
     # For Apache <= 2.3:
     Order allow,deny
