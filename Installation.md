@@ -32,7 +32,7 @@ Log into the server where you wish to install ViMbAdmin. In this document, I am 
 export INSTALL_PATH=/srv/vimbadmin
 ```
 
-You can install ViMbAdmin is a number of ways. In all cases you need PHP Composer installed (see requirements above).
+You can install ViMbAdmin in a number of ways. In all cases you need PHP Composer installed (see requirements above).
 
 1. Via PHP Composer:
 
