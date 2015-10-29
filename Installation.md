@@ -249,17 +249,5 @@ Once you click save, you're done! Log in and work away.
 
 ## Next Steps
 
-The next step is configuring a fully fledged mail system (Postfix, Dovecot for example) to use the above.
+The next step is configuring a [fully fledged mail](https://github.com/opensolutions/ViMbAdmin/wiki/Full-setup-installation-%28ViMbAdmin-postfix-dovecot%29) system (Postfix, Dovecot for example) to use the above.
 
-### Official Documentation
-
-* [[Mail System Install on Ubuntu]] (example in Saucy 13.10)
-
-### Third Party Documentation
-
-There are a number of howto documents for Postfix Admin which you can use such as:
-
-* http://pietervogelaar.nl/ubuntu-12-04-install-postfix-dovecot-and-vimbadmin/
-* http://wiki.dovecot.org/HowTo/DovecotLDAPostfixAdminMySQL
-* http://www.karlkatzke.com/centos-postfix-dovecot-spamassassin-postfixadmin-and-squirrelmail/
-* http://en.gentoo-wiki.com/wiki/Mail_server_using_Postfix_and_Dovecot
