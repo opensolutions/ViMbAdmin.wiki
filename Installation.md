@@ -1,4 +1,4 @@
-This document is a step by step guide to installing ViMbAdmin from various sources.
+This document is a step by step guide to installing ViMbAdmin from various sources. (if you are looking for a full setup with postfix and dovecot, you can find documentation [here](https://github.com/opensolutions/ViMbAdmin/wiki/Full-setup-installation-%28ViMbAdmin-postfix-dovecot%29).)
 
 ## Requirements
 
