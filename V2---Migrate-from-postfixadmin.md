@@ -23,7 +23,7 @@ The MySQL migrations needed are as follows (YMMV):
     ALTER TABLE  `admin` DROP PRIMARY KEY , ADD UNIQUE  `username` (  `username` );
     ALTER TABLE  `admin` ADD  `id` BIGINT( 20 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;
     ALTER TABLE  `admin` ADD  `super` TINYINT( 1 ) NULL;
-    UPDATE admin SET `password` = SHA1( CONCAT( `password`, 'your_security_salt' ) );
+    UPDATE admin SET `password` = SHA1( CONCAT( `password`, 'your_security_salt' ) ); // Works only with cleartext password.
     
     // set one of your admin users to be a super
     
