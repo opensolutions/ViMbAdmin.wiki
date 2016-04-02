@@ -33,7 +33,7 @@ We will list available hooks here. Please open a pull request to add additional 
   * `alias_add_addPreflush` 
   * `alias_add_addPostflush` 
 * Deleting Aliases
-  * `alias_delete_preRemove`
+  * `alias_delete_preRemove` - called before an alias is deleted. It must return true to allow deletion or false to cancel deletion;
   * `alias_delete_preFlush`
   * `alias_delete_postFlush`
 * Other Actions
