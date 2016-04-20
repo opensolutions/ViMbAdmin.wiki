@@ -31,7 +31,7 @@ php -r "readfile('https://getcomposer.org/installer');" | php
 mv composer.phar /usr/local/bin/composer
 ```
 
-Set the timezone in `/etc/php5/apache2/php.ini`, such as:
+Set the timezone in `/etc/php5/apache2/php.ini` and `/etc/php5/cli/php.ini`, such as:
 ```ini
 date.timezone = "UTC"
 ```
@@ -172,4 +172,3 @@ Everything outlined in the opening section should now be working. I've followed 
 * Enable [[Deleting Mailboxes]]
 * Enable [[Archiving Mailboxes]]
 * Configure [[Quotas]]
-
