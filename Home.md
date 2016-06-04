@@ -11,6 +11,7 @@
   * [Configuration Reference](Configuration)
   * [Complete Installation Example with Ubuntu](Mail-System-Install-on-Ubuntu)
   * [SSL Support](SSL-Support)
+  * [Vagrant]
 * Migrations
   * [Migrating from PostfixAdmin](Migrate-from-Postfix-Admin)
   * [Migrating from ViMbAdmin2](Migrate-from-ViMbAdmin2)
