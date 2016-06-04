@@ -1,6 +1,6 @@
 # Vagrant
 
-To aid development (as well as allowing easier evaluation), we use Vagrant.
+To aid development (as well as allowing easier evaluation), we use Vagrant. Please note that Vagrant is supposed to be used for **development and testing purposes only** and *must not* be used for productive systems.
 
 ## Quick Vagrant
 
