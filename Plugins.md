@@ -34,10 +34,10 @@ We will list available hooks here. Please open a pull request to add additional 
   * `alias_add_addPostflush` 
 * Deleting Aliases
   * `alias_delete_preRemove` - called before an alias is deleted. It must return true to allow deletion or false to cancel deletion!
-  * `alias_delete_preFlush`
-  * `alias_delete_postFlush`
+  * `alias_delete_preFlush` - called just before the database is flushed; Use this to make irreversible changes in the database.
+  * `alias_delete_postFlush` - called just after the database is flushed;  Use this to make irreversible changes in the database.
 * Other Actions
-  * `alias_toggleActive_preflush` 
+  * `alias_toggleActive_preflush`
   * `alias_toggleActive_postflush`
   * `alias_toggleActive_preToggle` - can be used to check if the alias is allowed to be toggled. Method must return true or false!
   
@@ -50,8 +50,8 @@ We will list available hooks here. Please open a pull request to add additional 
   * `mailbox_add_addPrepare` - called just before we determine if an add / edit form has been posted;
   * `mailbox_add_addPrevalidate` - called just before `$form->isValid()` is called;
   * `mailbox_add_addPostvalidate` - called just after a successful `$form->isValid()`; 
-  * `mailbox_add_addPreflush` - called just before the database is flushed;
-  * `mailbox_add_addPostflush` - called just after the database is flushed; 
+  * `mailbox_add_addPreflush` - called just before the database is flushed; Use this to make irreversible changes in the database.
+  * `mailbox_add_addPostflush` - called just after the database is flushed;  Use this to make irreversible changes in the database.
   * `mailbox_add_addFinish` - called just before the final `redirect()`
   * `mailbox_purge_preRemove` - called before a mailbox is deleted. It must return true to allow deletion or false to cancel deletion!
 
