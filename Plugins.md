@@ -23,22 +23,22 @@ Plugins implement an `update()` method which, typically, reflects on its own obj
 
 The standard workflow of hooks are normally:
 ```
-    <module>_<action>_pre<command> -> use to do pre checks, can be used to stop the action
+    <module>_<process>_pre<command> -> use to do pre checks, can be used to stop the action
                 |
                 v
-    <module>_<action>_preFlush -> do actions before changes are done in database
+    <module>_<process>_preFlush -> do actions before changes are done in database
                 |
                 v
-    interal processing in the core
+    interal processing in core
                 |
                 v
-    <module>_<action>_postFlush -> do actions after core is commited changes to database
+    <module>_<process>_postFlush -> do actions after core is commited changes to database
                 |
                 v
-    <module>_<action>_post<command> -> do additional actions before the workflow is finished
+    <module>_<process>_post<command> -> do additional actions before the workflow is finished
 ```
 * `<module>` could be alias, mailbox, see below for more detailed information
-* `<action>` can be add, delete, see below  for more detailed information
+* `<process>` can be add, delete, see below  for more detailed information
 * `<command>` is fixed by core, see below for more detailed information
 
 ## Available Hooks
