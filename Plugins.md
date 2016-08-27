@@ -19,6 +19,28 @@ The `application/plugins` directory and `application/modules/*/plugins` director
 
 Plugins implement an `update()` method which, typically, reflects on its own object and calls a function made up of this data if it exists. e.g. `$this->mailbox_add_addPrepare()`.
 
+## Workflow of Actions in Hooks
+
+The standard workflow of hooks are normally:
+```
+    <module>_<action>_pre<command> -> use to do pre checks, can be used to stop the action
+                |
+                v
+    <module>_<action>_preFlush -> do actions before changes are done in database
+                |
+                v
+    interal processing in the core
+                |
+                v
+    <module>_<action>_postFlush -> do actions after core is commited changes to database
+                |
+                v
+    <module>_<action>_post<command> -> do additional actions before the workflow is finished
+```
+* `<module>` could be alias, mailbox, see below for more detailed information
+* `<action>` can be add, delete, see below  for more detailed information
+* `<command>` is fixed by core, see below for more detailed information
+
 ## Available Hooks
 
 We will list available hooks here. Please open a pull request to add additional hooks.
