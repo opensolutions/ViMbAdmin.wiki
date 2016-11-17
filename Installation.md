@@ -16,7 +16,7 @@ apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php-gett
 ```
 
 For FreeBSD, the complete list of packages you will need to get started is this:
-```php-composer php55 php55-ctype php55-filter php55-gettext php55-hash php55-json php55-mcrypt php55-openssl php55-phar php55-pdo php55-pdo_YOURDATABASETYPE php55-YOURDATABASETYPE```
+```php-composer php56 php56-ctype php56-filter php56-gettext php56-hash php56-json php56-mcrypt php56-openssl php56-phar php56-pdo php56-pdo_YOURDATABASETYPE php56-YOURDATABASETYPE```
 These can be installed using ```pkg``` or ```portmaster```.
 
 ### Note ###
