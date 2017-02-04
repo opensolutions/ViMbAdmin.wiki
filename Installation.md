@@ -9,10 +9,13 @@ This document is a step by step guide to installing ViMbAdmin from various sourc
 * Memcached is **strongly recommended**;
 * A web server such as Apache2 or Lighttpd (also can be tested or previewed via the built in PHP web server).
 
-You'll also need various PHP5 libraries:
+You'll also need various PHP5/7 libraries:
 
 ```sh
+# for PHP5
 apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php-gettext libapache2-mod-php5
+# for PHP7
+apt-get install php7.0-cgi php7.0-mcrypt php-memcache php7.0-json php7.0-mysql php-gettext libapache2-mod-php7.0
 ```
 
 For FreeBSD, the complete list of packages you will need to get started is this:
