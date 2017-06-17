@@ -63,7 +63,7 @@ You can install ViMbAdmin in a number of ways. In all cases you need PHP Compose
    
    ```sh
    cd $(dirname $INSTALL_PATH)
-   VIMBADMIN_VERSION=3.0.16
+   VIMBADMIN_VERSION=3.0.15
    wget https://github.com/opensolutions/ViMbAdmin/archive/${VIMBADMIN_VERSION}.tar.gz
    tar zxf ${VIMBADMIN_VERSION}.tar.gz
    mv ViMbAdmin-${VIMBADMIN_VERSION} $INSTALL_PATH
