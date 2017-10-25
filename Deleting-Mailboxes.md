@@ -18,7 +18,7 @@ When this is checked, the mailbox is purged as normal but:
 This feature must be explicitly enabled by setting the following in `application.ini`:
 
 ```ini
-mailbox_deletion_fs_enable = true
+mailbox_deletion_fs_enabled = true
 ```
 
 ### Deleting the Mailboxes
