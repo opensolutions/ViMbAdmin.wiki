@@ -2,10 +2,10 @@ This document is a step by step guide to installing ViMbAdmin from various sourc
 
 ## Requirements
 
-* PHP >= 5.4 (with: mbstring);
+* PHP >= 5.4 (with: mbstring)  **[tested upto and including PHP 7.4];
 * [PHP Composer](https://getcomposer.org/download/);
 * Git (`apt-get install git` or `yum install git-core`);
-* A database - we officially support MySQL / MariaDB but any database supported by [Doctrine2 DBAL](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) should work fine;
+* A database - we officially support MySQL but any database supported by [Doctrine2 DBAL](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) may work;
 * Memcached is **strongly recommended**;
 * A web server such as Apache2 or Lighttpd (also can be tested or previewed via the built in PHP web server).
 
@@ -14,8 +14,9 @@ You'll also need various PHP5/7 libraries:
 ```sh
 # for PHP5
 apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php-gettext libapache2-mod-php5
-# for PHP7
-apt-get install php7.0-cgi php7.0-mcrypt php-memcache php7.0-json php7.0-mysql php-gettext libapache2-mod-php7.0
+# for PHP7.0
+apt-get install php7.0-cgi php-memcache php7.0-json php7.0-mysql php-gettext libapache2-mod-php7.0
+# etc for PHP 7.1, 7.2, 7.3
 ```
 
 For FreeBSD, the complete list of packages you will need to get started is this:
