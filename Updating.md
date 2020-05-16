@@ -20,7 +20,7 @@ git checkout 3.0.3
 
 3\. Ensure your external libraries are in sync via: 
 
-    composer update
+    composer install --prefer-dist --no-dev 
 
 4\. Complete any tasks identified by [the release announcement](https://github.com/opensolutions/ViMbAdmin/releases) for your new version such as:
 
