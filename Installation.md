@@ -23,11 +23,6 @@ For FreeBSD, the complete list of packages you will need to get started is this:
 ```php-composer php56 php56-ctype php56-filter php56-gettext php56-hash php56-json php56-mcrypt php56-openssl php56-phar php56-pdo php56-pdo_YOURDATABASETYPE php56-YOURDATABASETYPE```
 These can be installed using ```pkg``` or ```portmaster```.
 
-### Note ###
-
-* PHP 5.4 is a **requirement** for ViMbAdmin V3. It will **NOT** work with PHP 5.3.
-* Due to the size of some dependencies, it might be necessary to increase Composer's timeout, [as described here](https://getcomposer.org/doc/03-cli.md#composer-process-timeout).
-
 ## Installation
 
 Log into the server where you wish to install ViMbAdmin. In this document, I am going to assume your install path is `/srv/vimbadmin` and I will reference this using `$INSTALL_PATH`. You can thus copy and paste commands if you set the following appropriately:
@@ -41,7 +36,7 @@ You can install ViMbAdmin in a number of ways. In all cases you need PHP Compose
 1. Via PHP Composer:
 
    ```sh
-   composer create-project opensolutions/vimbadmin $INSTALL_PATH -s dev
+   composer create-project --prefer-dist --no-dev opensolutions/vimbadmin 
    ```
 
    At the end of this process, composer will ask you:
@@ -55,7 +50,7 @@ You can install ViMbAdmin in a number of ways. In all cases you need PHP Compose
    ```sh
    git clone https://github.com/opensolutions/ViMbAdmin.git $INSTALL_PATH
    cd $INSTALL_PATH
-   composer install --dev
+   composer install --prefer-dist --no-dev 
    ```
 
 3. Via tarball (this method is discouraged as it will make updating more difficult): 
@@ -69,7 +64,7 @@ You can install ViMbAdmin in a number of ways. In all cases you need PHP Compose
    tar zxf ${VIMBADMIN_VERSION}.tar.gz
    mv ViMbAdmin-${VIMBADMIN_VERSION} $INSTALL_PATH
    cd $INSTALL_PATH
-   composer install
+   composer install --prefer-dist --no-dev 
    ```
 
 ### Filesystem Permissions
