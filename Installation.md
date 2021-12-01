@@ -199,7 +199,7 @@ You need to tell nginx to find ViMbAdmin and what URL it should be served under.
 server {
     listen      80;
     server_name vimbadmin.example.com;
-    root        /opt/vimbadmin/public;
+    root        /srv/vimbadmin/public;
 
     index index.php;
 
