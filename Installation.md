@@ -1,30 +1,20 @@
-:warning: **This instruction is outdated and not valid for ViMbAdmin v3.3.0** :warning: 
 
-
-This document is a step by step guide to installing ViMbAdmin from various sources. (if you are looking for a full setup with postfix and dovecot, you can find documentation [here](https://github.com/opensolutions/ViMbAdmin/wiki/Full-setup-installation-%28ViMbAdmin-postfix-dovecot%29).)
+This document is a step by step guide to installing ViMbAdmin from various sources. (if you are looking for a full setup with postfix and dovecot, you can find documentation [here](https://github.com/opensolutions/ViMbAdmin/wiki/Full-setup-installation-%28ViMbAdmin-postfix-dovecot%29) - but you will need to adjust for modern versions of Linux, etc.)
 
 ## Requirements
 
-* PHP >= 5.4 (with: mbstring)  **[tested upto and including PHP 7.4]**;
+* PHP >= 8.0;
 * [PHP Composer](https://getcomposer.org/download/);
 * Git (`apt-get install git` or `yum install git-core`);
 * A database - we officially support MySQL but any database supported by [Doctrine2 DBAL](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) may work;
-* Memcached is **strongly recommended**;
+* Memcached is recommended;
 * A web server such as Apache2 or Lighttpd (also can be tested or previewed via the built in PHP web server).
 
-You'll also need various PHP5/7 libraries:
+You'll also need various PHP libraries:
 
 ```sh
-# for PHP5
-apt-get install php5-cgi php5-mcrypt php5-memcache php5-json php5-mysql php-gettext libapache2-mod-php5
-# for PHP7.0
-apt-get install php7.0-cgi php-memcache php7.0-json php7.0-mysql php-gettext libapache2-mod-php7.0
-# etc for PHP 7.1, 7.2, 7.3
+apt-get install php-cgi php-memcache php-json php-mysql php-gettext libapache2-mod-php
 ```
-
-For FreeBSD, the complete list of packages you will need to get started is this:
-```php-composer php56 php56-ctype php56-filter php56-gettext php56-hash php56-json php56-mcrypt php56-openssl php56-phar php56-pdo php56-pdo_YOURDATABASETYPE php56-YOURDATABASETYPE```
-These can be installed using ```pkg``` or ```portmaster```.
 
 ## Installation
 
@@ -62,7 +52,7 @@ You can install ViMbAdmin in a number of ways. In all cases you need PHP Compose
    
    ```sh
    cd $(dirname $INSTALL_PATH)
-   VIMBADMIN_VERSION=3.0.15
+   VIMBADMIN_VERSION=3.4.0
    wget https://github.com/opensolutions/ViMbAdmin/archive/${VIMBADMIN_VERSION}.tar.gz
    tar zxf ${VIMBADMIN_VERSION}.tar.gz
    mv ViMbAdmin-${VIMBADMIN_VERSION} $INSTALL_PATH
@@ -91,8 +81,6 @@ CREATE DATABASE `vimbadmin`;
 GRANT ALL ON `vimbadmin`.* TO `vimbadmin`@`localhost` IDENTIFIED BY 'password';
 FLUSH PRIVILEGES;
 ```
-
-**NB: 2015-02-02 - due to [#124](https://github.com/opensolutions/ViMbAdmin/issues/124), the database currently needs to be called `vimbadmin`.**
 
 Change the host as appropriate above and chose a secure random password. Note the host, database name, user and password for later.
 
@@ -165,12 +153,7 @@ Alias /vimbadmin /srv/vimbadmin/public
     Options FollowSymLinks
     AllowOverride FileInfo
     
-    # For Apache <= 2.3:
-    Order allow,deny
-    allow from all
-    
-    # For Apache >= 2.4
-    # Require all granted    
+    Require all granted    
 </Directory>
 ```
 
@@ -222,7 +205,7 @@ server {
         fastcgi_split_path_info ^(.+\.php)(/.+)$;
         #NOTE: You should have "cgi.fix_pathinfo = 0;" in php.ini
 
-        fastcgi_pass    unix:/var/run/php5-fpm.sock;
+        fastcgi_pass    unix:/var/run/php8.0-fpm.sock;
         fastcgi_index   index.php;
         fastcgi_param   SCRIPT_FILENAME $document_root$fastcgi_script_name;
         include         fastcgi_params;
