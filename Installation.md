@@ -13,7 +13,7 @@ This document is a step by step guide to installing ViMbAdmin from various sourc
 You'll also need various PHP libraries:
 
 ```sh
-apt-get install php-cgi php-memcache php-json php-mysql php-gettext libapache2-mod-php
+apt-get install php-cgi php-memcache php-json php-mysql php-gettext php-xml libapache2-mod-php
 ```
 
 ## Installation
